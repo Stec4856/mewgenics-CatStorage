@@ -1,0 +1,11 @@
+{
+  "title": "猫咪存储",
+  "version": "0.5.1",
+  "description": "在家园中冷冻与解冻猫咪，支持批量收取、属性排序和右键查看只读资料。\n\n适用：Windows 64 位，Steam 正式版 Build 25143593。需要 Mewjector v3 和 Mewtator 的 DLL 支持。请先备份存档，升级前请停用旧版模组，避免重复加载。\n\n冷冻台账仍保存在游戏目录 Mewtator\\CatStorage，卸载前请先解冻所有猫。",
+  "author": "Stec",
+  "requirements": [],
+  "dll_order": [
+    "CatStorage_sqlite.dll",
+    "CatStorage.dll"
+  ]
+}
