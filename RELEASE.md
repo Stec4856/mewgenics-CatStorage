@@ -1,4 +1,4 @@
-# 猫咪存储 v0.5.1 ｜ Stec
+# 猫咪存储 v1.0.0 ｜ Stec
 
 在 Mewgenics 家园里暂时存放猫咪，需要时再把原来的猫接回家。
 
@@ -8,6 +8,6 @@
 
 **适配目标：** Windows x64，Steam 正式版 Build 25143593。需要 Mewjector API v3 与已开启 DLL 支持的 Mewtator。改名后的构建已通过编译和打包检查，尚未在游戏内复验。
 
-**安装：** 下载附件 `CatStorage-0.5.1.zip`，解压到 `Mewtator/mods/`，在管理器中启用「猫咪存储」。Source code 是开发者源码，不是安装包。
+**安装：** 下载附件 `CatStorage-1.0.0.zip`，解压到 `Mewtator/mods/`，在管理器中启用「猫咪存储」。Source code 是开发者源码，不是安装包。
 
 **升级前请先退出游戏，备份存档及 `Mewtator/CatStorage/`，停用旧版。** 不要同时加载新旧版本。卸载前必须先解冻全部猫咪，保存并重读确认。

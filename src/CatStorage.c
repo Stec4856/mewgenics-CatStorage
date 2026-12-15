@@ -1,4 +1,4 @@
-/* CatStorage 0.5 - Steam build 25143593. */
+/* CatStorage 1.0.0 - Steam build 25143593. */
 #include <windows.h>
 #include <tlhelp32.h>
 #include <stdint.h>
@@ -198,7 +198,7 @@ static DWORD WINAPI init_thread(LPVOID param){
     g_house_update = (uint64_t(__fastcall*)(uint64_t))tramp;
     HANDLE ui=CreateThread(NULL,0,overlay_main,NULL,0,NULL);
     if(ui)CloseHandle(ui);
-    lg("v0.5.1 managed ready: base=%p house_update=%p scene_entity=%p housecat=%p remove=%p autosave=%p",
+    lg("v1.0.0 managed ready: base=%p house_update=%p scene_entity=%p housecat=%p remove=%p autosave=%p",
        (void*)g_base, (void*)tramp, (void*)g_create_entity, (void*)g_create_housecat, (void*)g_remove_cat, (void*)g_autosave);
     return 0;
 }

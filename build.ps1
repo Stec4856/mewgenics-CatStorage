@@ -14,7 +14,7 @@ foreach($name in $files){ Copy-Item "$PSScriptRoot/mod/$name" $stage -Force }
 Copy-Item "$PSScriptRoot/LICENSE" $stage -Force
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
-$zip="$out/CatStorage-0.5.1.zip"
+$zip="$out/CatStorage-1.0.0.zip"
 $stream=[IO.File]::Open($zip,[IO.FileMode]::Create)
 try {
  $archive=New-Object IO.Compression.ZipArchive($stream,[IO.Compression.ZipArchiveMode]::Create)
