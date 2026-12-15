@@ -6,8 +6,6 @@
 
 </div>
 
-# CatStorage
-
 > [!NOTE]
 > **AI Disclaimer:** This mod was made entirely by AI — the code, the artwork, the testing, and even this description. The human was only responsible for cracking the whip and taking the credit.
 
